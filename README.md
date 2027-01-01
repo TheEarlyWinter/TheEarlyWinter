@@ -78,4 +78,7 @@
 
 <sub>Stay curious, keep building.</sub>
 
+<br/>
+<sub>Co-authored with <a href="https://github.com/TheHakimi">@TheHakimi</a>.</sub>
+
 </div>
